@@ -1,3 +1,9 @@
+commit 6a9d569b23572be14556df1584c448bf848b430f
+Author: buntita <buntitasungthongpleng@gmail.com>
+Date:   Fri Oct 17 20:27:08 2025 +0700
+
+    เพิ่มไฟล์ git log
+
 commit 158c2579150fe678cf0dafeac184595d21f0c8e0
 Author: buntita <buntitasungthongpleng@gmail.com>
 Date:   Fri Oct 17 20:27:08 2025 +0700
